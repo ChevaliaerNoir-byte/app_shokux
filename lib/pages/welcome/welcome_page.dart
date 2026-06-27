@@ -32,7 +32,7 @@ class WelcomePage extends StatelessWidget {
             ),
             SizedBox(height: 15),
             Text(
-              "Restourant Shoku X adalah restourant jepang berbasis web dengan melakukan pemesanan melalui qr code",
+              "Restoran Shoku X adalah restoran jepang berbasis web dengan melakukan pemesanan melalui qr code",
               style:TextStyle(
                 fontSize:20,
                 color:Colors.red,
